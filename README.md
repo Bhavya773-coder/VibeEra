@@ -30,7 +30,7 @@ Before you start, make sure you have the following installed:
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Bhavya773-coder/VibeEra
 cd ChatbotMain
 
 # Make setup script executable and run it
